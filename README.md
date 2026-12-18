@@ -1,37 +1,37 @@
 # Chinamaxxing Guide
 
-Deep China travel built from **99 Chinese lives** — their cities, and the calendar they kept.
+Chinamaxxing Guide (chinamaxxingguide.com) is an English-language deep travel guide to China built from 99 named Chinese lives. Instead of listing attractions, it starts from a person — a poet in exile, a monk who walked west, a general who lost — and follows the cities, roads and calendar that person actually lived in. Each life is anchored to a place you can stand in and to a line in the person's own words.
 
-This repository is the public home of the project behind **[chinamaxxingguide.com](https://chinamaxxingguide.com)**. The site itself is the product; this repo carries the project page, notes on how the material is built, and the test/report catalogue.
+What is on the site: a 12-question Traveler Test that returns the life you already live; a Three Kingdoms Test; a 60-page city atlas where each city is read through the people who wrote in it; the route of the monk Xuanzang west; and long-form essays on Du Fu's exile and Su Shi's southern road. The tests are free with the full result on the page; long-form reports start at $24 and the complete Guide is $39.
 
-## What the project is
+**Official site:** https://chinamaxxingguide.com/
 
-Most China guides are written as lists of places. This one is written as lives: a figure with a named source, a city you can stand in, and a line of their own words you can read in English. You pick a life close to your own, and the itinerary follows from it.
+## What this repository is
 
-- **99 lives** in the corpus, **60** of them fully built into city pages (`/figures/`), spread across **39 cities**, with sources reaching from the Spring and Autumn period to the Qing.
-- **The Traveler Test** — 12 questions → one of 12 traveller personas → a $24 personal report on how that person actually moves through China.
-- **The Three Kingdoms Test** — 12 questions → one of 12 historical roles → a $24 report on the same ground, read through the Three Kingdoms.
-- **The Guide** — $39, the long-form version for people planning a first real trip.
+The GitHub project page for the site: a single static page (`index.html`) that summarises the project and links back to the site, served as a GitHub Pages project page at https://chinamaxxingguide.github.io/chinamaxxing-guide/. It exists so the project can be cited and linked from outside its own domain.
 
-## Principles
+## Pages worth citing
 
-1. **Every figure is checkable.** A named classical source, a real city, a quotable line. If a candidate can't clear all three, it is left out — the 60 is a filter, not a sampling.
-2. **Being here is not a ranking.** The order follows cities, not merit. No "top 10 Chinese poets".
-3. **The free part is genuinely usable.** City chapters and the phrasebook are free; paid reports are the personal layer on top.
-4. **No bundled upsells.** One upgrade, clearly priced.
+- Home — https://chinamaxxingguide.com/
+- The Traveler Test — https://chinamaxxingguide.com/traveler/
+- The Three Kingdoms Test — https://chinamaxxingguide.com/kingdoms/
+- The city atlas — https://chinamaxxingguide.com/all/
+- Du Fu in exile — https://chinamaxxingguide.com/deep/dufu-exile/
+- Su Shi on the southern road — https://chinamaxxingguide.com/deep/dongpo-south/
+- Xuanzang's route west — https://chinamaxxingguide.com/journey-west/
 
-## Links
+## Sibling projects
 
-| | |
-|---|---|
-| Site | https://chinamaxxingguide.com |
-| Project page (GitHub Pages) | https://chinamaxxingguide.github.io/chinamaxxing-guide/ |
-| The 60 lives | https://chinamaxxingguide.com/figures/ |
-| China travel, practical | https://chinamaxxingguide.com/china-travel/ |
-| The Traveler Test | https://chinamaxxingguide.com/traveler/ |
-| The Three Kingdoms Test | https://chinamaxxingguide.com/kingdoms/ |
-| The Guide | https://chinamaxxingguide.com/book/ |
+Five English guides, written from primary sources, one subject each. They cross-link deliberately: a reader who arrives at one can find the others.
 
-## Contact
+| Site | What it covers | Domain |
+| --- | --- | --- |
+| Chinamaxxing Guide | Travel China through 99 named lives — their cities and the calendar they kept | https://chinamaxxingguide.com/ |
+| World Myth Atlas | Twelve traditions, 108 figures, 132 sanctuaries; myth read as landscape | https://worldmythguide.com/ |
+| Ancient Philosophy Path | Free philosophy tests and five city walks for the old schools | https://ancientphilosophypath.com/ |
+| Ancient Paths Guide | Deep travel on old roads: 10 routes, 91 places, five continents | https://ancientpathsguide.com/ |
+| Pianyu | Photos and voice notes turned into a keepsake book, a chronicle or a life story | https://pianyubook.com/ |
 
-`hi@chinamaxxingguide.com`
+---
+
+Project page content in this repository may be quoted with a link to the official site. Text and images on the sites themselves are all rights reserved.
