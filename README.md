@@ -25,6 +25,7 @@ Most China guides are written as lists of places. This one is written as lives: 
 | | |
 |---|---|
 | Site | https://chinamaxxingguide.com |
+| Project page (GitHub Pages) | https://chinamaxxingguide.github.io/chinamaxxing-guide/ |
 | The 60 lives | https://chinamaxxingguide.com/figures/ |
 | China travel, practical | https://chinamaxxingguide.com/china-travel/ |
 | The Traveler Test | https://chinamaxxingguide.com/traveler/ |
