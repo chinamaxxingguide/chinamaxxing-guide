@@ -44,6 +44,8 @@ Free to reuse with a link back. Computed from the Chinese lunisolar calendar in 
 - `data/chinamaxxing-types.json` — the seven types, scoring bands, and the city that confirms each.
 - `data/china-survival-stages.json` — the six stages of everyday competence and their thresholds.
 
+- Sibling datasets, same licence and the same frozen 1.0.0 release: [ancient-thinkers-axes](https://github.com/chinamaxxingguide/ancient-thinkers-axes) (32 thinkers on six axes) and [ancient-paths-stages](https://github.com/chinamaxxingguide/ancient-paths-stages) (11 routes, 100 stages).
+
 The rule the calendar file encodes, in one line: the Chinese year begins at Lunar New Year, so anyone born in January or early February belongs to the previous year's animal — the mistake most zodiac pages make.
 
 ## Other projects by the same publisher
