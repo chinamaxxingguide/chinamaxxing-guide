@@ -18,7 +18,8 @@ The GitHub project page for the site: a single static page (`index.html`) that s
 - The Chinamaxxing Test — https://chinamaxxingguide.com/test/chinamaxxing/
 - Could you survive China? — https://chinamaxxingguide.com/test/survival/
 - Chinese zodiac calculator — https://chinamaxxingguide.com/tools/zodiac/
-- The city atlas — https://chinamaxxingguide.com/all/
+- Cities and regions — https://chinamaxxingguide.com/cities/
+- The archive, 99 figures by temperament — https://chinamaxxingguide.com/people/
 - Du Fu in exile — https://chinamaxxingguide.com/deep/dufu-exile/
 - Su Shi on the southern road — https://chinamaxxingguide.com/deep/dongpo-south/
 - Xuanzang's route west — https://chinamaxxingguide.com/journey-west/
