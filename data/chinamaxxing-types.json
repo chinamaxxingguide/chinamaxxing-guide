@@ -1,0 +1,115 @@
+{
+  "source": "Chinamaxxing Guide — https://chinamaxxingguide.com/test/chinamaxxing/",
+  "what": "Twelve everyday questions about habits in China, scored 0–100, mapped to seven types. Habits, not personality.",
+  "bands": [
+    {
+      "min": 0,
+      "max": 20,
+      "name": "Tourist",
+      "line": "You have seen China through a window, and the window was clean."
+    },
+    {
+      "min": 21,
+      "max": 40,
+      "name": "Curious",
+      "line": "You have noticed the water is hot and wondered why."
+    },
+    {
+      "min": 41,
+      "max": 60,
+      "name": "Converted",
+      "line": "You changed one habit and it stuck."
+    },
+    {
+      "min": 61,
+      "max": 80,
+      "name": "Local-adjacent",
+      "line": "You would survive a week here without a guide."
+    },
+    {
+      "min": 81,
+      "max": 100,
+      "name": "Half-Chinese",
+      "line": "You have stopped noticing which country you are in."
+    }
+  ],
+  "types": [
+    {
+      "code": "HW",
+      "slug": "hot-water",
+      "name": "Hot Water Person",
+      "pinyin": "rè shuǐ pài",
+      "hanzi": "热水派",
+      "oneLine": "Your body is something to maintain, not to push.",
+      "sting": "You have never once drunk iced water in winter and felt good about it.",
+      "cityConfirming": "Chengdu",
+      "cityUrl": "https://chinamaxxingguide.com/cities/chengdu/"
+    },
+    {
+      "code": "BDJ",
+      "slug": "baduanjin",
+      "name": "Baduanjin Elder",
+      "pinyin": "bā duàn jǐn zhǎng lǎo",
+      "hanzi": "八段锦长老",
+      "oneLine": "You found the thing everyone pays for: twenty slow minutes in the morning.",
+      "sting": "Your resting heart rate is in better shape than your career plan.",
+      "cityConfirming": "Hangzhou",
+      "cityUrl": "https://chinamaxxingguide.com/cities/hangzhou/"
+    },
+    {
+      "code": "GTR",
+      "slug": "rail",
+      "name": "Rail Runner",
+      "pinyin": "gāo tiě dǎng",
+      "hanzi": "高铁党",
+      "oneLine": "China, to you, is a grid — not a list of places.",
+      "sting": "You have chosen a train over a flight and been right about it, twice.",
+      "cityConfirming": "Xi'an",
+      "cityUrl": "https://chinamaxxingguide.com/cities/xian/"
+    },
+    {
+      "code": "QRN",
+      "slug": "qr",
+      "name": "QR Native",
+      "pinyin": "sǎo mǎ yuán zhù mín",
+      "hanzi": "扫码原住民",
+      "oneLine": "You stopped carrying a wallet and never once missed it.",
+      "sting": "You have paid a street vendor through a QR code taped to a cardboard box.",
+      "cityConfirming": "Shanghai",
+      "cityUrl": "https://chinamaxxingguide.com/cities/shanghai/"
+    },
+    {
+      "code": "NMC",
+      "slug": "night-market",
+      "name": "Night Market Creature",
+      "pinyin": "yè shì shēng wù",
+      "hanzi": "夜市生物",
+      "oneLine": "Your China starts after nine: smoke, plastic stools, a grill, someone's grandmother on the till.",
+      "sting": "You have planned a trip around one dish and told nobody the real reason.",
+      "cityConfirming": "Chongqing",
+      "cityUrl": "https://chinamaxxingguide.com/cities/chongqing/"
+    },
+    {
+      "code": "PDD",
+      "slug": "bargain",
+      "name": "Bargain Hunter",
+      "pinyin": "pīn duō duō liè rén",
+      "hanzi": "拼多多猎人",
+      "oneLine": "You found that the same factory sells it for a tenth, if you'll wait four days.",
+      "sting": "There is a group-buy link in your history that you are not proud of.",
+      "cityConfirming": "Guangzhou",
+      "cityUrl": "https://chinamaxxingguide.com/cities/guangzhou/"
+    },
+    {
+      "code": "THR",
+      "slug": "teahouse",
+      "name": "Teahouse Regular",
+      "pinyin": "chá guǎn cháng zhù",
+      "hanzi": "茶馆常驻",
+      "oneLine": "You sit. That is the entire skill.",
+      "sting": "You have stayed so long that someone brought a second cup without being asked.",
+      "cityConfirming": "Yangzhou",
+      "cityUrl": "https://chinamaxxingguide.com/cities/yangzhou/"
+    }
+  ]
+}

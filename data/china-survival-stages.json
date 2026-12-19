@@ -1,0 +1,99 @@
+{
+  "source": "Chinamaxxing Guide — https://chinamaxxingguide.com/test/survival/",
+  "what": "Twelve situations (ordering, paying, trains, queues, toilets, toasts), scored 0–100, mapped to six stages of competence.",
+  "bands": [
+    {
+      "max": 20,
+      "name": "You would survive the airport",
+      "line": "Everything after baggage claim is still theory."
+    },
+    {
+      "max": 40,
+      "name": "You would survive with a guide",
+      "line": "You are fine as long as somebody else orders."
+    },
+    {
+      "max": 60,
+      "name": "You would survive alone, badly",
+      "line": "You would eat, move and pay — and be tired by six."
+    },
+    {
+      "max": 80,
+      "name": "You would survive, and enjoy it",
+      "line": "The friction has stopped being the interesting part."
+    },
+    {
+      "max": 100,
+      "name": "You would not be a tourist",
+      "line": "You would be a person with errands."
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "code": "PKG",
+      "slug": "package-tourist",
+      "name": "The Package Tourist",
+      "hanzi": "跟团的",
+      "oneLine": "You are seeing China through a bus window, and the window is clean.",
+      "sting": "You have been to China. You have not been anywhere in it.",
+      "cityConfirming": "Xi'an",
+      "cityUrl": "https://chinamaxxingguide.com/cities/xian/"
+    },
+    {
+      "stage": 2,
+      "code": "NEW",
+      "slug": "first-timer",
+      "name": "The First-Timer",
+      "hanzi": "初来的",
+      "oneLine": "You have the apps installed and no idea what happens when they fail.",
+      "sting": "Your plan works. That is the problem with it.",
+      "cityConfirming": "Beijing",
+      "cityUrl": "https://chinamaxxingguide.com/cities/beijing/"
+    },
+    {
+      "stage": 3,
+      "code": "OK",
+      "slug": "comfortable",
+      "name": "The Comfortable One",
+      "hanzi": "住得惯的",
+      "oneLine": "You have opinions about which city has the best breakfast.",
+      "sting": "You stopped being impressed, which is how you know it worked.",
+      "cityConfirming": "Chengdu",
+      "cityUrl": "https://chinamaxxingguide.com/cities/chengdu/"
+    },
+    {
+      "stage": 4,
+      "code": "HALF",
+      "slug": "local-adjacent",
+      "name": "Local-Adjacent",
+      "hanzi": "半个本地人",
+      "oneLine": "People have stopped handing you the tourist menu.",
+      "sting": "You get the real price now. You also get the real queue.",
+      "cityConfirming": "Guangzhou",
+      "cityUrl": "https://chinamaxxingguide.com/cities/guangzhou/"
+    },
+    {
+      "stage": 5,
+      "code": "PASS",
+      "slug": "passes-as-local",
+      "name": "Passes As Local",
+      "hanzi": "像本地人",
+      "oneLine": "A stranger asked you for directions and you answered.",
+      "sting": "You did not say you were not from here. You just pointed.",
+      "cityConfirming": "Chongqing",
+      "cityUrl": "https://chinamaxxingguide.com/cities/chongqing/"
+    },
+    {
+      "stage": 6,
+      "code": "LOCAL",
+      "slug": "actually-local",
+      "name": "Actually Local",
+      "hanzi": "本地人",
+      "oneLine": "You complain about your city the way only locals do.",
+      "sting": "You are not from here. It has stopped mattering — to you and to them.",
+      "cityConfirming": "Chaozhou",
+      "cityUrl": "https://chinamaxxingguide.com/cities/chaozhou/"
+    }
+  ]
+}
