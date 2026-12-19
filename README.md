@@ -15,10 +15,35 @@ The GitHub project page for the site: a single static page (`index.html`) that s
 - Home — https://chinamaxxingguide.com/
 - The Traveler Test — https://chinamaxxingguide.com/traveler/
 - The Three Kingdoms Test — https://chinamaxxingguide.com/kingdoms/
+- The Chinamaxxing Test — https://chinamaxxingguide.com/test/chinamaxxing/
+- Could you survive China? — https://chinamaxxingguide.com/test/survival/
+- Chinese zodiac calculator — https://chinamaxxingguide.com/tools/zodiac/
 - The city atlas — https://chinamaxxingguide.com/all/
 - Du Fu in exile — https://chinamaxxingguide.com/deep/dufu-exile/
 - Su Shi on the southern road — https://chinamaxxingguide.com/deep/dongpo-south/
 - Xuanzang's route west — https://chinamaxxingguide.com/journey-west/
+
+## The three free tests (December 2026)
+
+Three short tests, no login, result on the page. They exist to answer a question a guide cannot: what kind of China person are you, and what would prove it.
+
+| Test | What it asks | Result | URL |
+| --- | --- | --- | --- |
+| The Chinamaxxing Test | 12 everyday questions — hot water, QR codes, night markets, 5:50 trains | 0–100 plus one of seven types (Hot Water Person, Night Market Creature, QR Native…) | /test/chinamaxxing/ |
+| Could you survive China? | 12 situations — the QR-only stall, the rejected tip, the toast you cannot refuse | One of six stages, from Package Tourist to Actually Local | /test/survival/ |
+| Chinese zodiac calculator | A birth date | Animal, branch, stem, element and the Lunar New Year that decides it, 1930–2031 | /tools/zodiac/ |
+
+Design note: the share cards are Chinese paintings (工笔 figures) and bronze zodiac heads in the manner of the Yuanmingyuan water-clock heads, not stock illustration, because the card is the only part most people will ever see of the site.
+
+## Open data
+
+Free to reuse with a link back. Computed from the Chinese lunisolar calendar in ICU, not copied from a third-party table.
+
+- `data/zodiac-calendar-1930-2031.json` — 102 years: Lunar New Year date, animal, branch, stem, element, sexagenary pair. Recomputing confirms 2026 is a Fire Horse (丙午) beginning 17 February 2026, and 2027 a Fire Goat (丁未) beginning 7 February 2027.
+- `data/chinamaxxing-types.json` — the seven types, scoring bands, and the city that confirms each.
+- `data/china-survival-stages.json` — the six stages of everyday competence and their thresholds.
+
+The rule the calendar file encodes, in one line: the Chinese year begins at Lunar New Year, so anyone born in January or early February belongs to the previous year's animal — the mistake most zodiac pages make.
 
 ## Other projects by the same publisher
 
