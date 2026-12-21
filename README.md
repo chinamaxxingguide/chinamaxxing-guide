@@ -9,9 +9,9 @@ This repository is the public home of the project behind **[chinamaxxingguide.co
 Most China guides are written as lists of places. This one is written as lives: a figure with a named source, a city you can stand in, and a line of their own words you can read in English. You pick a life close to your own, and the itinerary follows from it.
 
 - **99 lives** in the corpus, **60** of them fully built into city pages (`/figures/`), spread across **39 cities**, with sources reaching from the Spring and Autumn period to the Qing.
-- **The Traveler Test** — 12 questions → one of 12 traveller personas → a $24 personal report on how that person actually moves through China.
-- **The Three Kingdoms Test** — 12 questions → one of 12 historical roles → a $24 report on the same ground, read through the Three Kingdoms.
-- **The Guide** — $39, the long-form version for people planning a first real trip.
+- **The Traveler Test** — 12 questions → one of 12 traveller personas → a personal report on how that person actually moves through China.
+- **The Three Kingdoms Test** — 12 questions → one of 12 historical roles → a report on the same ground, read through the Three Kingdoms.
+- **The Guide** — the long-form version for people planning a first real trip.
 
 ## Principles
 
