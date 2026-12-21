@@ -2,7 +2,7 @@
 
 Chinamaxxing Guide (chinamaxxingguide.com) is an English-language deep travel guide to China built from 99 named Chinese lives. Instead of listing attractions, it starts from a person — a poet in exile, a monk who walked west, a general who lost — and follows the cities, roads and calendar that person actually lived in. Each life is anchored to a place you can stand in and to a line in the person's own words.
 
-What is on the site: a 12-question Traveler Test that returns the life you already live; a Three Kingdoms Test; a 60-page city atlas where each city is read through the people who wrote in it; the route of the monk Xuanzang west; and long-form essays on Du Fu's exile and Su Shi's southern road. The tests are free with the full result on the page; long-form reports start at $24 and the complete Guide is $39.
+What is on the site: a 12-question Traveler Test that returns the life you already live; a Three Kingdoms Test; a 60-page city atlas where each city is read through the people who wrote in it; the route of the monk Xuanzang west; and long-form essays on Du Fu's exile and Su Shi's southern road. The tests are free, with the full result on the page.
 
 **Official site:** https://chinamaxxingguide.com/
 
